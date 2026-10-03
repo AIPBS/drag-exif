@@ -19,7 +19,7 @@
 - If you prefer to receive updates, you can use Flatpak.
 
   > ```sh
-  > flatpak --user remote-add --if-not-exists dragexif https://aipbs.github.io/drag-exif/flatpark.flatpakrepo
+  > flatpak --user remote-add --if-not-exists dragexif https://aipbs.github.io/drag-exif/dragexif.flatpakrepo
   > flatpak --user install dragexif com.aipeac.dragexif
   > ```
   > Notice: This is a project-maintained Flatpak remote held on github page, not Flathub.

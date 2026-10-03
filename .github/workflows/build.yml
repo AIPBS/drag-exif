@@ -376,7 +376,7 @@ jobs:
           gpg_key="$(base64 -w0 "$pages/flatpark.gpg")"
           owner="${GITHUB_REPOSITORY_OWNER,,}"
           repository="${GITHUB_REPOSITORY#*/}"
-          cat > "$pages/flatpark.flatpakrepo" <<EOF
+          cat > "$pages/dragexif.flatpakrepo" <<EOF
           [Flatpak Repo]
           Title=Drag Exif
           Url=https://${owner}.github.io/${repository}/repo

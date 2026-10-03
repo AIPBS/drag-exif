@@ -25,7 +25,7 @@
 - 你可以从 [Release 页面](https://github.com/AIPBS/drag-exif/releases/) 下载。
 - 你也可以从Flatpak下载.
   > ```sh
-  > flatpak --user remote-add --if-not-exists dragexif https://aipbs.github.io/drag-exif/flatpark.flatpakrepo
+  > flatpak --user remote-add --if-not-exists dragexif https://aipbs.github.io/drag-exif/dragexif.flatpakrepo
   > flatpak --user install dragexif com.aipeac.dragexif
   > ```
   > 这是 DragExif 项目自行维护的 Flatpak 远程仓库，不是 Flathub。仓库中的
