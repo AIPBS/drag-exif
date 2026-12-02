@@ -1,3 +1,9 @@
+> 📦 Archived Dec 2, 2026: This app was originally meant to bring that app's feature to Linux and introducing more features for free, but as of now this project adds almost nothing as the upstream moved on. Flatpak and Microsoft Store are still downloadable.
+> > From June 2026, the framework this project's upstream used, ImageGlass, started to support Linux in its v10 release.
+> >
+> > From August 2026, the upstream app itself started supporting Linux as well, and editing EXIF tags becomes a part of free version feature at least no later than that.
+
+
 # DragExif
 
 **English | [中文](readmes/README_zh.md)**
